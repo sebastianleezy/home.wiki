@@ -34,7 +34,7 @@ Currently following files are needed:
 1. `config/local/*`
 - `config/sensitive.php`
 
-Copy the contents of the following and edit the values in the files accordingly...
+Copy the contents of the following and edit the values in the files accordingly... Development folder will contain memcached.php. **Do not place that in your local folder.**
 
 1. `application/config/development/*` --> `application/config/local/*` 
 - `application/config/sensitive.php.sample` --> `application/config/sensitive.php`
