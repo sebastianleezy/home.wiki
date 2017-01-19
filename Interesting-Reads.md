@@ -2,7 +2,7 @@
   1. [Chalk for browser console](https://github.com/mohebifar/konsul)
 
 ## Readings
-  1. [Data](http://thesecretlivesofdata.com/raft/)
+  1. [Lives of data](http://thesecretlivesofdata.com/raft/)
   2. [Domain Driven Design](https://www.thoughtworks.com/insights/blog/domain-driven-design-services-architecture)
   3. [Lessons on Speed](https://classroom.udacity.com/courses/ud884/lessons/1464158641/concepts/14734291220923)
   4. [Performance on memcache](https://d0.awsstatic.com/whitepapers/performance-at-scale-with-amazon-elasticache.pdf)
