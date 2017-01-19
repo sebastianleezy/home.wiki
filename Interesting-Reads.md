@@ -1,5 +1,6 @@
 ## Libraries
-  1. [Chalk for browser console](https://github.com/mohebifar/konsul)
+  1. [ ] [Chalk for browser console](https://github.com/mohebifar/konsul)
+  2. [ ] [Debug for node](https://www.npmjs.com/package/debug)
 
 ## Readings
   1. [ ] [Lives of data](http://thesecretlivesofdata.com/raft/)
