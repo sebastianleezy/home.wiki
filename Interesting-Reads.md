@@ -12,3 +12,6 @@
 
 ## References
   1. [CSS references](http://cssreference.io/)
+
+## Things to do
+  1. [ ] Make npm logger a library
